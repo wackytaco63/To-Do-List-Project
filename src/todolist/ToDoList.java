@@ -8,7 +8,7 @@ public class ToDoList {
 		 tasks = new ArrayList<Task>();
 	}
 	
-	public void addTask(Task task) {
+	public void addTask(Task task) { 
 		tasks.add(task);
 	}
 	public void removeTask(int index) {
